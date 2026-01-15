@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Learning Hub | Free Resources</title>
+    <style>
+        /* আধুনিক ও ক্লিন ডিজাইন */
+        :root { --primary: #2563eb; --secondary: #3b82f6; --dark: #1e293b; --light: #f8fafc; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        .navbar { background: white; padding: 1rem 2rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center; }
+        .hero { background: linear-gradient(rgba(37, 99, 235, 0.9), rgba(30, 41, 59, 0.9)), url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200'); background-size: cover; color: white; padding: 100px 20px; text-align: center; }
+        
+        .container { max-width: 1000px; margin: -50px auto 50px; padding: 0 20px; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        
+        .contact-form { background: white; margin-top: 50px; padding: 40px; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #e2e8f0; border-radius: 8px; outline: none; }
+        input:focus { border-color: var(--primary); }
+        
+        .btn { background: var(--primary); color: white; padding: 12px 25px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; width: 100%; transition: 0.3s; }
+        .btn:hover { background: var(--secondary); }
+        
+        .footer { text-align: center; padding: 40px; color: #64748b; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🎓 Smart Learning Hub</h2>
+</div>
+
+<div class="hero">
+    <h1>আপনার শিক্ষার যাত্রা শুরু হোক এখানে</h1>
+    <p>সেরা নোটস এবং গাইড এখন সবার জন্য উন্মুক্ত</p>
+</div>
+
+<div class="container">
+    <div class="card-grid">
+        <div class="card">
+            <h3>📐 Mathematics</h3>
+            <p>সহজ কৌশলে গণিত শেখার জন্য সেরা গাইড বুক।</p>
+            <button class="btn" onclick="secureAlert()">ডাউনলোড করুন</button>
+        </div>
+        <div class="card">
+            <h3>🔬 Science</h3>
+            <p>পদার্থ, রসায়ন ও জীববিজ্ঞানের জটিল টপিকগুলোর সমাধান।</p>
+            <button class="btn" onclick="secureAlert()">ডাউনলোড করুন</button>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h3 style="text-align:center; margin-bottom: 20px;">📩 আমাদের সাথে যোগাযোগ করুন</h3>
+        <form action="https://formspree.io/f/YOUR_ID_HERE" method="POST">
+            <label>আপনার নাম</label>
+            <input type="text" name="name" placeholder="যেমন: আবির হোসেন" required>
+            
+            <label>আপনার ইমেইল</label>
+            <input type="email" name="email" placeholder="example@mail.com" required>
+            
+            <label>আপনার মেসেজ</label>
+            <textarea name="message" rows="4" placeholder="কিভাবে সাহায্য করতে পারি?" required></textarea>
+            
+            <button type="submit" class="btn">মেসেজ পাঠান</button>
+        </form>
+    </div>
+</div>
+
+<div class="footer">
+    <p>© 2026 Smart Learning Hub | Privacy Protected Site</p>
+</div>
+
+<script>
+    function secureAlert() {
+        alert("নিরাপত্তার স্বার্থে ডাউনলোডের আগে ফর্মটি পূরণ করুন। আমাদের টিম আপনাকে ইমেইলে লিংক পাঠিয়ে দিবে।");
+    }
+
+    // কোনো ক্ষতিকারক ট্র্যাকিং স্ক্রিপ্ট এখানে নেই
+    console.log("Site loaded securely.");
+</script>
+
+</body>
+</html>
